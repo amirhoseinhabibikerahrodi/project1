@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#head-hamasi{
+width: 100%;
+height: 500px;
+background-color: rgb(13, 13, 13);
+
+
+}
+#title{
+    width: 100%;
+    height: 85px;
+    background-color: rgb(29, 42, 219);
+}
+#title > h1{
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 1pc rgb(14, 14, 14);
+    font-size: 45.5555px;
+
+}
+#link{
+    padding: 10px;
+    width: 100%;
+    height: 66px;
+    background-color: rgba(21, 21, 21, 0.647);
+}
+.button-link{
+    height: 50px;
+    background-color: rgba(20, 21, 21, 0.647);
+    border: 2px solid white;
+    color: white;
+    border-radius: 5px;
+}
+#center-index-page{
+    border-top: 1px solid white;
+    width: 100%;
+    height: 500px;
+    background-color: rgb(13, 13, 13);
+}
+#info-hamasi{
+    width: 100%;
+    height: 0;
+    
+}
+#info-hamasi > h1{
+    color: white;
+    text-align: center;
+}
+#end-page{
+    width: 100%;
+    height: 666px;
+    background-color: rgb(19, 1, 1);
+    padding: 20px; 
+}
+#phone-bale-address-resources{
+    width: 100%;
+    box-shadow: 2px 2px 1pt rgb(73, 16, 16);
+    border-radius: 20px;
+    height: 250px;
+    background-color: rgb(200, 212, 207); 
+}
+#coment{
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    box-shadow: 2px 2px 1pt rgb(73, 16, 16);
+    border-radius: 20px;
+    height: 250px;
+    background-color: black;
+}
+#coment > p{
+    color: white;
+}
+#text-submit-coment{
+    width: 500px;
+    height: 155px !important;    
+}
+#coment > form > button{
+    height: 50px;
+    width: 100px;
+    background-color:gray;
+    border: 2px solid gray;
+    color: white;
+    border-radius: 5px;
+}
+#copy-right{
+    width: 100%;
+    box-shadow: 2px 2px 1pt rgb(73, 16, 16);
+    border-radius: 20px; 
+    height: 50px;
+    margin-top: 30px;
+    background-color: rgb(218, 41, 71); 
+}
+#copy-right > h4{
+    text-align: center;
+    color: white;
+    font-size: 12.936px;
+    text-shadow: 1px 1px 2px rgba(24, 2, 0, 0.3512457);
+}
+#copy-right > h6{
+    text-align: center;
+    color: white;
+    font-size: 6.00000000000000000000000000000000000000000000000000000000000000000003px;
+    text-shadow: 1px 1px 5px rgba(243, 244, 244,0.935);
+}
+#some-text-for-info{
+    width: 50%;
+    height: 50%;
+    text-align: center;
+
+}
+#abut{
+    color: white;
+}

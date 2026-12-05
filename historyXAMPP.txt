@@ -1,0 +1,4 @@
+   17  chmod +x xampp-linux-*-installer.run
+   18  sudo ./xampp-linux-*-installer.run
+   36  sudo /opt/lampp/lampp start
+

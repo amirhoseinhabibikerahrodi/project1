@@ -1,0 +1,9 @@
+*.example
+me.html
+DBC/
+*.png
+*.jpg
+*.jpeg
+*.webp
+.idea/
+.vscode/
